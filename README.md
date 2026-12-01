@@ -16,13 +16,13 @@ I build web apps with **Python/Django** and **Node.js/Express** on **PostgreSQL*
 
 ## Tech
 
-**Backend:** Python, Django (ORM, Admin), Node.js, Express, REST APIs, JWT, auth & roles
-**Data:** PostgreSQL, MySQL, SQLite, MongoDB
-**Frontend:** JavaScript, HTML, CSS, Tailwind CSS, React (Angular and Vue basics)
-**Tools:** Git/GitHub, Docker (basic), Railway, Gunicorn, Swagger, Postman, agile
-**AI:** Claude Code, AI agents, OpenAI API, prompt engineering
+- **Backend:** Python, Django (ORM, Admin), Node.js, Express, REST APIs, JWT, auth & roles
+- **Data:** PostgreSQL, MySQL, SQLite, MongoDB
+- **Frontend:** JavaScript, HTML, CSS, Tailwind CSS, React (Angular and Vue basics)
+- **Tools:** Git/GitHub, Docker (basic), Railway, Gunicorn, Swagger, Postman, agile
+- **AI:** Claude Code, AI agents, OpenAI API, prompt engineering
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/nicolás-medina-605bb72b7) · nmedina2603@gmail.com
+[LinkedIn](https://www.linkedin.com/in/nicolás-medina-605bb72b7) · nmedina2603@gmail.com  
 Spanish (native) · English (intermediate)
