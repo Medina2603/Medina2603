@@ -8,11 +8,12 @@ I build web apps with **Python/Django** and **Node.js/Express** on **PostgreSQL*
 
 ## Featured projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**SelloClub**](https://github.com/Medina2603/vuelvo) | Digital stamp loyalty cards that customers save to Apple Wallet, Google Wallet or a PWA | Django · HTMX · PostgreSQL · Celery · Docker |
-| [**Visitas CRM**](https://github.com/Medina2603/inmocitas-crm) | Visit-scheduling CRM with email reminders and an AI assistant with tool calling | Node.js · Express · SQLite · node-cron |
-| [**Chart of accounts**](https://github.com/Medina2603/helissa-prueba) | Fullstack technical test: hierarchical accounting catalog | NestJS · React · TypeScript · Vitest |
+| Project | What it is | Highlights | Stack |
+|---|---|---|---|
+| [**SelloClub**](https://github.com/Medina2603/vuelvo) | Multi-tenant SaaS for digital stamp loyalty cards saved to Apple Wallet, Google Wallet or a PWA | 238 automated tests · automated DB backups with GitHub Actions · Docker, Railway/Render configs | Django · HTMX · PostgreSQL · Celery · Docker |
+| [**Visitas CRM**](https://github.com/Medina2603/inmocitas-crm) | Visit-scheduling CRM with an AI assistant (tool calling) that books and updates visits from natural language | 88 tests + AI eval suite (19/19) · email reminders 24 h / 2 h / 30 min before each visit | Node.js · Express · SQLite · node-cron |
+| **Trinb** *(private, demo on request)* | Business management SaaS: inventory, sales, invoicing and reports for small businesses | 992 automated tests · 114 merged PRs · CI with pip-audit, bandit and gitleaks · tax/currency rules for 11 countries · English/Spanish | Django · PostgreSQL · ReportLab |
+| [**Chart of accounts**](https://github.com/Medina2603/helissa-prueba) | Fullstack technical test: hierarchical accounting catalog | Business-rule validation, tested API | NestJS · React · TypeScript · Vitest |
 
 ## Tech
 
